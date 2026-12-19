@@ -22,6 +22,7 @@ const links = [
   { to: "/experience", label: "Experience" },
   { to: "/projects", label: "Projects" },
   { to: "/skills", label: "Skills" },
+  { to: "/pte", label: "PTE Course" },
   { to: "/contacts", label: "Contact" },
 ];
 
@@ -170,7 +171,7 @@ export default function Navbar() {
 
   /* Close the mobile menu if the window grows to desktop size */
   useEffect(() => {
-    const mq = window.matchMedia("(min-width: 1024px)");
+    const mq = window.matchMedia("(min-width: 1280px)");
     const onChange = (e) => {
       if (e.matches) setOpen(false);
     };
@@ -222,7 +223,7 @@ export default function Navbar() {
       />
 
       <nav
-        className={`relative mx-auto flex max-w-6xl items-center justify-between px-6 transition-[padding] duration-300 motion-reduce:transition-none ${
+        className={`relative mx-auto flex max-w-7xl items-center justify-between px-6 transition-[padding] duration-300 motion-reduce:transition-none ${
           scrolled ? "py-2" : "py-3"
         }`}
         aria-label="Main"
@@ -259,7 +260,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop */}
-        <div className="hidden items-center gap-1 lg:flex">
+        <div className="hidden items-center gap-1 xl:flex">
           <div
             className="relative flex items-center"
             onMouseLeave={() => setHovered(null)}
@@ -332,7 +333,7 @@ export default function Navbar() {
         </div>
 
         {/* Mobile controls */}
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="flex items-center gap-2 xl:hidden">
           <ThemeToggle theme={theme} onToggle={toggle} />
           <button
             type="button"
@@ -348,8 +349,8 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {open && (
-        <div className="relative border-t border-line lg:hidden">
-          <div className="mx-auto max-w-6xl space-y-1 px-6 py-4">
+        <div className="relative border-t border-line xl:hidden">
+          <div className="mx-auto max-w-7xl space-y-1 px-6 py-4">
             {links.map((l, i) => (
               <div
                 key={l.to}

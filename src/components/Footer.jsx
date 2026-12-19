@@ -11,6 +11,7 @@ const navLinks = [
   { to: "/projects", label: "Projects" },
   { to: "/skills", label: "Skills" },
   { to: "/contacts", label: "Contact" },
+  { to: "/pte", label: "PTE Course" },
 ];
 
 // "var(--fg)" keeps GitHub visible in both dark and light mode

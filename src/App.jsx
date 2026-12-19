@@ -9,6 +9,7 @@ import Home from "./pages/Home";
 import Experience from "./pages/Experience";
 import Projects from "./pages/Projects";
 import Contacts from "./pages/Contacts";
+import PTE from "./pages/PTE";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -48,6 +49,7 @@ export default function App() {
           <Route path="/skills" element={<Skills />} />
           <Route path="/contacts" element={<Contacts />} />
           <Route path="*" element={<NotFound />} />
+          <Route path="/pte" element={<PTE />} />
         </Routes>
       </main>
       <Footer />
